@@ -1,14 +1,22 @@
 ## Installation from sources
-   * Download [[https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/velma_setup.sh][script]] file (use save as)
+
+
+   * Download [[script|https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/velma_setup.sh]] script file (use save as)
    * Copy *friComm.h* to the same directory
    * open console
    * source ros setup
-<verbatim> source /opt/ros/indigo/setup.bash  </verbatim>
+```
+source /opt/ros/indigo/setup.bash
+```
    * go to the directory where *velma_setup.sh* is downloaded
    * change the *velma_setup.sh* mode
-<verbatim>chmod +x velma_setup.sh</verbatim>
+```
+chmod +x velma_setup.sh
+```
    * Run the script with destination directory as an argument. [It automatically downloads and install entire workspace.] 
-<verbatim>./velma_setup.sh ~/ws_velma</verbatim>
+```
+./velma_setup.sh ~/ws_velma
+```
 
 ## Turning on the system
    * Adjust the Velma torso so that both red triangles point each other.
@@ -29,20 +37,32 @@
 
 ## On PC:
    * Use ssh to log in on lwr-controller:
-<verbatim>ssh lwr-controller</verbatim>
+```
+ssh lwr-controller
+```
    * Set up environment variables:
-<verbatim>source ~/ws_velma/underlay/devel/setup.bash</verbatim>
+```
+source ~/ws_velma/underlay/devel/setup.bash
+```
    * Check if you are permmited to execute xenomai processes (your user have to be added to xenomai group)
    * Run launch file:
-<verbatim>roslaunch velma_controller velma_controler.launch</verbatim>
+```
+roslaunch velma_controller velma_controler.launch
+```
    * Wait till synchronization of torso and head is completed
 
    * Use ssh to log in on lwr-controller in another terminal:
-<verbatim>ssh lwr-controller</verbatim>
+```
+ssh lwr-controller
+```
    * Set up environment variables:
-<verbatim>source ~/ws_velma/underlay/devel/setup.bash</verbatim>
+```
+source ~/ws_velma/underlay/devel/setup.bash
+```
    * Run script:
-<verbatim>rosrun velma_controller enable_controller.py</verbatim>
+```
+rosrun velma_controller enable_controller.py
+```
 
 
 
