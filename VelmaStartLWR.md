@@ -27,12 +27,12 @@ chmod +x velma_setup.sh
 
 ## On both panels:
    * Wait several minutes for "PowerOn Finished" message.
-   * You can change focus between windows with <img src="%ATTACHURLPATH%/velma_focus.png" alt="velma_focus.png" width="20" height="20" /> button.
+   * You can change focus between windows with [[images/velma_focus.png]] button.
    * To remove all error messages from the console, focus on the console and click "Ackn. All" button (in the bottom).
-   * Rotate the key to "Automatic" position: <img src="%ATTACHURLPATH%/velma_auto.png" alt="velma_auto.png" width="20" height="17" />
+   * Rotate the key to "Automatic" position: [[images/velma_auto.png]]
    * Choose "fri_start" program and run it with Select button.
-   * Turn on drive power stage with <img src="%ATTACHURLPATH%/velma_poweron.png" alt="velma_poweron.png" width="20" height="20" /> button (top-right). The "I" sign in the bottom of the window should change color from red to green.
-   * Push and hold <img src="%ATTACHURLPATH%/velma_continue.png" alt="velma_continue.png" width="20" height="20" /> button untill the robot is turns on.
+   * Turn on drive power stage with [[images/velma_poweron.png]] button (top-right). The "I" sign in the bottom of the window should change color from red to green.
+   * Push and hold [[images/velma_continue.png]] button untill the robot is turns on.
    * Push and hold the same button again untill the program starts running. [All 3 icons in the bottom should be green now.]
 
 ## On PC:
