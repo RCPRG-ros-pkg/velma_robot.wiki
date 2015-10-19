@@ -1,4 +1,4 @@
----++ Installation from sources
+## Installation from sources
    * Download [[https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/velma_setup.sh][script]] file (use save as)
    * Copy *friComm.h* to the same directory
    * open console
@@ -10,14 +10,14 @@
    * Run the script with destination directory as an argument. [It automatically downloads and install entire workspace.] 
 <verbatim>./velma_setup.sh ~/ws_velma</verbatim>
 
----++ Turning on the system
+## Turning on the system
    * Adjust the Velma torso so that both red triangles point each other.
    * Turn on the GN4 fuse (it is in 032 fuse box at top-right corner). The lwr-controller PC starts up instantly.
    * Turn on both Kuka controllers by turning the switch from "O" to "I".
    * Find and get Emergency Stops for Kuka and the torso. Turn the Emergency Stop switches off.
 
 
----++ On both panels:
+## On both panels:
    * Wait several minutes for "PowerOn Finished" message.
    * You can change focus between windows with <img src="%ATTACHURLPATH%/velma_focus.png" alt="velma_focus.png" width="20" height="20" /> button.
    * To remove all error messages from the console, focus on the console and click "Ackn. All" button (in the bottom).
@@ -27,7 +27,7 @@
    * Push and hold <img src="%ATTACHURLPATH%/velma_continue.png" alt="velma_continue.png" width="20" height="20" /> button untill the robot is turns on.
    * Push and hold the same button again untill the program starts running. [All 3 icons in the bottom should be green now.]
 
----++ On PC:
+## On PC:
    * Use ssh to log in on lwr-controller:
 <verbatim>ssh lwr-controller</verbatim>
    * Set up environment variables:
